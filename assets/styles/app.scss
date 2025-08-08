@@ -2,7 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
-
+.sf-toolbar{
+	visibility: hidden;
+}
+.tooltip{
+	visibility: hidden;
+	position: absolute;
+}
+.has-tooltip:hover .tooltip {
+	visibility: visible;
+	z-index: 10000;
+}
 .pagination {
   span a{
     display: inline-block;
@@ -48,7 +58,6 @@
   font-size: 14px;
   font-weight: 600;
   letter-spacing: -0.04em;
-  padding-right: 10px;
   opacity: 0.95;
   text-align: center;
   align-items: center;

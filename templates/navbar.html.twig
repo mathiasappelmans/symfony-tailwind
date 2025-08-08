@@ -3,7 +3,7 @@
         <!-- left menu horizontal -->        
         <!-- Logo -->
         <a href="{{ url('app_product') }}" class="flex items-center space-x-3 rtl:space-x-reverse">
-            <img src="{{ asset('images/Warner_Bros_logo.png')}}" class="h-10" alt="Flowbite Logo" />
+            <img src="{{ asset('images/logo-canvas.svg')}}" class="h-10" alt="Flowbite Logo" />
         </a>
         <div class="flex items-center my-auto">                
             <!-- Mobile menu button-->
@@ -22,10 +22,14 @@
                             class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-gray-700 hover:text-white">
                             News Api
                         </a>
-                        <a href="/publish"
+                        <a href="#"
                             class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-gray-700 hover:text-white">
                             Publish Mercure
                         </a>
+                        {# <a href="/publish"
+                            class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-gray-700 hover:text-white">
+                            Publish Mercure
+                        </a> #}
                         <a href="/client"
                             class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-gray-700 hover:text-white">
                             Client Mercure
@@ -35,18 +39,12 @@
             </div>
         </div>
         <!-- right menu horizontal -->
-        <div class="flex flex-row justify-end space-x-6">
+        <div class="flex flex-row justify-end space-x-4">
             <!-- Github -->
             <div class="my-auto text-white">
                 <a href="https://github.com/tomatoweb/symfony-tailwind" target="_blank"
-                    class="flex axil-btn btn-fill-primary h-10 w-32 justify-between text-white">
-                    <span class="">
-                        <img alt='' class="w-8 mt-[1.19rem]" src="images/DoubleChevron.svg" />
-                    </span>
-                    <span class="mr-2 text-white">
-                        Code on
-                    </span>
-                    <img alt='' class="w-6" src="images/Github.png" />
+                    class="flex axil-btn px-3 btn-fill-primary h-10 justify-between text-white">
+                    <img alt='' class="w-7" src="images/Github.png" />
                 </a>
             </div>
             <!-- Profile -->
@@ -174,17 +172,20 @@
         </div>
     </div>
     <!-- Mobile Toggle menu -->
-    <div class="hidden absolute bg-slate-500 w-44 rounded-md left-20" id="mobile-menu">
+    <div class="hidden absolute bg-slate-500 rounded-md left-20 z-50" id="mobile-menu">
         <div class="space-y-1 px-2 pb-3 pt-2">
-            <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-gray-700 hover:text-white" -->
             <a href="/news"
                 class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-gray-700 hover:text-white">
                 News Api
             </a>
-            <a href="/publish"
+            <a href="#"
                 class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-gray-700 hover:text-white">
                 Publish Mercure
             </a>
+            {# <a href="/publish"
+                class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-gray-700 hover:text-white">
+                Publish Mercure
+            </a> #}
             <a href="/client"
                 class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-gray-700 hover:text-white">
                 Client Mercure
