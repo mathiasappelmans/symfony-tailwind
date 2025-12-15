@@ -23,7 +23,10 @@ services:
 
     # add more service definitions when explicit configuration is needed
     # please note that last definitions always *replace* previous ones
-
+    App\Demo:
+      class: App\Demo
+      arguments:
+        $key: 'thisIsMyApiKey'
 # Injecter un argument dans un service
 # Décommenter ces lignes pour injecter l'apikey dans le service
 #

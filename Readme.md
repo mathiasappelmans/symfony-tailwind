@@ -1,36 +1,31 @@
 
-
-Symfony 7 
-	+ Tailwind 
+## Symfony 7 
+	+ Tailwind                         	Tailwind needs Encore-Webpack to build, not Asset-Mapper
 	+ Mercure-Hub Real-time Push 
+	+ Messenger async queueing
 	+ Knp Paginator
 
-
-// DEMO
-- Launch xamp
+## DEMO local
+- composer install
+- npm install
+- Launch xamp (see .env for database config)
 - npm run watch
-- php -S localhost:8000 -t public            (symfony server:start)  
+- php -S localhost:8000 -t public            OR symfony server:start  
 
-
-// DEPLOYMENT 
-(on remote server)
+## DEPLOYMENT on VPS
 
 git pull 
-
 composer install
-
 npm i
-
 npm run build
 
+## Mercure 
+https://symfony.com/doc/current/mercure.html
 
 
-Documentation Mercure :    https://symfony.com/doc/current/mercure.html
-
-
-add new image: 
-
-- put it in public/images and call it in template like this 
-	<img src="{{ asset('images/logo.svg')}}" class="h-10" alt="Logo" />
-
-- sometimes is the builded image broken: just delete it in assets/images and refresh the page
+## MailPit
+- download mailpit.exe (https://github.com/axllent/mailpit/releases/tag/v1.21.8)
+- put it in the bin directory 
+- ./bin/mailpit
+- localhost:8025   (client port)
+- configure .env : MAILER_DSN=smtp://localhost:1025  (mailpit sending port)
